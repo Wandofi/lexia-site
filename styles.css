@@ -268,6 +268,61 @@ p { margin: 0; }
   background: #050505;
 }
 
+/* ---------- A aplicação ---------- */
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: end;
+  gap: 28px;
+}
+
+.app {
+  margin: 0;
+}
+
+.app-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.app-icon {
+  width: 56px;
+  height: 56px;
+  flex: none;
+}
+
+.app-head strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.25rem;
+  color: var(--foreground);
+}
+
+.app-sources {
+  display: block;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.app-shot {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card);
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+}
+
+.app-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* ---------- Cards ---------- */
 
 .grid {
@@ -493,6 +548,7 @@ p { margin: 0; }
 
 @media (max-width: 900px) {
   .audience,
+  .apps,
   .steps {
     grid-template-columns: 1fr;
   }
